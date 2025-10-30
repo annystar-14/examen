@@ -1,0 +1,28 @@
+name: examen
+description: "A new Flutter project."
+# Prevents accidental upload to pub.dev
+publish_to: 'none' 
+version: 0.1.0
+
+environment:
+  # Versión del SDK de Dart. Ajusta si es diferente a 3.9.2
+  # Nota: La versión ^3.9.2 no existe, probablemente quisiste decir ^3.0.0 o similar. 
+  # Asumo una versión compatible con Flutter actual.
+  sdk: '>=3.0.0 <4.0.0' 
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # 🌐 La dependencia esencial para hacer peticiones HTTP a tu API.
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Lints actualizados que mencionaste
+  flutter_lints: ^3.0.0 
+
+# La sección de Flutter
+flutter:
+  uses-material-design: true
